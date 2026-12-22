@@ -1,0 +1,4 @@
+interface:
+  display_name: "蒸馏万物"
+  short_description: "根据当前资料与使用目标提炼知识和成品技能，不预设领域、数量或主从结构"
+  default_prompt: "使用 $distill-anything 蒸馏我提供的资料，从正文和使用目标决定能力结构，保留来源与边界。"
